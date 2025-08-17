@@ -1,0 +1,13 @@
+{
+  "step1_baseIRN": "SIMPLEDEMO2024001-94ND90NR-20250815",
+  "step2_timestamp": 1755266385,
+  "step3_irnWithTimestamp": "SIMPLEDEMO2024001-94ND90NR-20250815",
+  "step4_payload": {
+    "irn": "SIMPLEDEMO2024001-94ND90NR-20250815",
+    "certificate": "Z3ZhdnhxQXgzdDMvZ3V0bEJpekxqN25CbFFIZ0JoRzBjNzcrdEVaMnIrYz0="
+  },
+  "step5_payloadJSON": "{\"irn\":\"SIMPLEDEMO2024001-94ND90NR-20250815\",\"certificate\":\"Z3ZhdnhxQXgzdDMvZ3V0bEJpekxqN25CbFFIZ0JoRzBjNzcrdEVaMnIrYz0=\"}",
+  "step6_encryptedBase64": "cFA6Shybt8HYEeelQ3zB4sgSGSdaD3g6S+ftu03NOFsNwy1K/e1Vz+ot6skScp537/aY/kngQFibYDVTs1ocaIvBH3/G3WwALqR8PttzInKreEApxeSL4fDPK8AmIJTDPZ0YPC177QPAmQdJCFmyNeJ2zR0V9A/tZ589oM5OgGJozjOST2qEqic0HNrc68OI+4oGGOvSUY8fkF5BJl10cLnk4dNLtPNidCMeOzuDopGnnu6zz6rjGp3ygN1JqTLeDnwsDQsbp4/uTtrPy/p/55AdhEH2yy+ZfAqQU7nFuh6MLa3eMtd8bs+X1xJyHR5f8Gq0P+sPsb1MMofmELd6uw==",
+  "step7_qrCodeReady": true,
+  "specification": "QR code contains only the Base64 encrypted data from step 6"
+}

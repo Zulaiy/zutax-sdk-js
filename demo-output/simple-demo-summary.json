@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-08-15T13:59:45.124Z",
+  "invoice": {
+    "number": "SIMPLE-DEMO-2024-001",
+    "supplier": "Demo Supplier Ltd",
+    "customer": "Demo Customer Corp",
+    "amount": 150000,
+    "currency": "NGN",
+    "irn": "SIMPLEDEMO2024001-94ND90NR-20250815"
+  },
+  "qrCodes": {
+    "dataUrl": {
+      "length": 8170,
+      "preview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAAAklEQVR4AewaftIAABeXSURBVO3BQX"
+    },
+    "svg": {
+      "length": 8458,
+      "preview": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"256\" height=\"256\" viewBox=\"0 0 77 77\" shape-rendering"
+    },
+    "buffer": {
+      "size": 6230
+    },
+    "custom": {
+      "length": 16778,
+      "preview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAddUlEQVR4AezBQY4b2ZIAQfeE7n9lH+"
+    }
+  },
+  "files": {
+    "standardPNG": "simple-demo-qr.png",
+    "svg": "simple-demo-qr.svg",
+    "bufferPNG": "simple-demo-qr-buffer.png",
+    "customPNG": "simple-demo-qr-custom.png",
+    "workflow": "simple-demo-workflow.json"
+  }
+}
