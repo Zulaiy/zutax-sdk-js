@@ -251,9 +251,10 @@ export class FIRSSigner {
     qrCodeReady: boolean;
   } {
     const timestamp = Math.floor(Date.now() / 1000);
+    const irnWithTimestamp = `${irn}.${timestamp}`;
     
     const payload: FIRSSigningPayload = {
-      irn: irn,
+      irn: irnWithTimestamp,
       certificate: this.firsCertificate || ''
     };
     
@@ -263,7 +264,7 @@ export class FIRSSigner {
     return {
       baseIRN: irn,
       timestamp,
-      irnWithTimestamp: irn,
+      irnWithTimestamp: irnWithTimestamp,
       payload,
       payloadJson,
       encryptedData: encryptionResult.encryptedBase64,
