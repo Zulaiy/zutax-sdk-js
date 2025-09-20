@@ -1,5 +1,5 @@
 {
-  "name": "firs-einvoice-js",
+  "name": "zutax-sdk-js",
   "version": "1.0.0",
   "description": "JavaScript/TypeScript SDK for FIRS E-Invoicing API Integration",
   "main": "dist/index.js",
@@ -43,5 +43,9 @@
     "express": "^5.1.0",
     "supertest": "^7.1.4",
     "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zulaiy/zutax-sdk-js.git"
   }
 }
